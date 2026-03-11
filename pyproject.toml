@@ -1,0 +1,21 @@
+[project]
+name = "ratter_au_anthropic_utils"
+version = "0.0.1"
+authors = [ { name="Ratter" } ]
+description = "Python package for converting inputs & outputs for the Anthropic SDK (`anthropic`) to & from plain text."
+readme = "README.md"
+classifiers = [
+  "Operating System :: OS Independent",
+  "Typing :: Typed",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Development Status :: 3 - Alpha",
+]
+license = "CC-BY-4.0"
+license-files = [ "LICENSE.txt" ]
+requires-python = ">=3.13"
+dependencies = [
+  "anthropic>=0.79.0",
+]
+
+[project.urls]
+Repository = "https://github.com/ratter-au/py-anthropic-utils"
